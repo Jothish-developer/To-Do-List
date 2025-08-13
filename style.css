@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #00b4db, black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container for everything */
+
+
+/* Input field */
+#adding {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 65%;
+    font-size: 1rem;
+    margin-right: 8px;
+    outline: none;
+    background: #f1f1f1;
+    transition: 0.3s;
+}
+
+#adding:focus {
+    background: white;
+    box-shadow: 0 0 5px #00b4db;
+}
+
+/* Add button */
+button {
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    background: #00b4db;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: green;
+}
+
+/* List container */
+#list-container {
+    margin-top: 20px;
+    list-style: none;
+}
+
+/* List items */
+#list-container li {
+    background: white;
+    color: black;
+    margin: 6px 0;
+    padding: 5px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: fadeIn 0.6s ease;
+}
+
+/* Delete button inside list */
+#list-container li button {
+    background: #ff4b5c;
+    padding: 5px 8px;
+    font-size: 0.85rem;
+    border-radius: 6px;
+}
+
+#list-container li button:hover {
+    background: #e60026;
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
